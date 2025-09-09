@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新时代人民新诉求与美好愿望</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: 'Microsoft YaHei', sans-serif;
+      background: linear-gradient(to right, #f0f9ff, #cbebff);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin: 0;
+    }
+    nav {
+      background: #357ABD;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0.8rem;
+      border-bottom: 2px solid #2c5fa3;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #FFD700;
+    }
+    section {
+      padding: 2rem;
+      line-height: 1.8;
+    }
+    h2 {
+      color: #4a90e2;
+      border-left: 6px solid #4a90e2;
+      padding-left: 10px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .highlight {
+      color: #e94e77;
+      font-weight: bold;
+    }
+    footer {
+      background: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+    }
+    .timeline {
+      border-left: 4px solid #4a90e2;
+      margin: 2rem 0;
+      padding-left: 1rem;
+    }
+    .timeline div {
+      margin-bottom: 1rem;
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: all 0.6s ease-in-out;
+    }
+    .timeline div.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    button {
+      background: #4a90e2;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #357ABD;
+    }
+    .chart-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    canvas {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      padding: 0.5rem;
+      width: 320px !important;
+      height: 320px !important;
+    }
+  </style>
+</head>
+<body>
+  <header data-aos="fade-down">
+    <h1>新时代下的人民新诉求与美好愿望</h1>
+    <p>—— 从“有没有”到“好不好”的时代转变</p>
+  </header>
+
+  <nav>
+    <a href="#s1">新诉求</a>
+    <a href="#s2">成就</a>
+    <a href="#s3">愿望</a>
+    <a href="#s4">数据图表</a>
+  </nav>
+
+  <section id="s1" data-aos="fade-up">
+    <h2>1. 新时代的新诉求</h2>
+    <div class="card">
+      <p>随着生活水平提高，人们的关注点发生了明显转变：</p>
+      <ul>
+        <li>从 <span class="highlight">物质温饱</span> 转向 <span class="highlight">高质量生活</span></li>
+        <li>更加关心 <span class="highlight">教育公平、医疗保障、居住环境</span></li>
+        <li>追求 <span class="highlight">民主法治、公平正义、安全感</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s2" data-aos="fade-up">
+    <h2>2. 十年来的回应与成就</h2>
+    <div class="timeline" id="timeline">
+      <div><span>✔ 脱贫攻坚：</span> 全面小康社会实现，数亿人脱贫。</div>
+      <div><span>✔ 医疗保障：</span> 全民医保体系基本覆盖。</div>
+      <div><span>✔ 教育公平：</span> 义务教育普及率显著提升。</div>
+      <div><span>✔ 养老与保障：</span> “老有所养、弱有所扶”持续推进。</div>
+    </div>
+  </section>
+
+  <section id="s3" data-aos="fade-up">
+    <h2>3. 亟待解决的美好愿望</h2>
+    <div class="card">
+      <p>新时代人民还有一些尚未完全满足的愿望：</p>
+      <ol>
+        <li>城乡、区域发展差距亟待缩小</li>
+        <li>法治与公平正义需进一步完善</li>
+        <li>绿色生态环境与宜居城市建设仍需努力</li>
+        <li>更丰富的精神文化生活与高质量教育资源</li>
+      </ol>
+      <button onclick="alert('未来可期，让我们一起努力！')">展望未来</button>
+    </div>
+  </section>
+
+  <section id="s4" data-aos="fade-up">
+    <h2>4. 数据可视化：人民诉求满足程度</h2>
+    <div class="chart-container">
+      <canvas id="doughnutChart"></canvas>
+      <canvas id="barChart"></canvas>
+    </div>
+  </section>
+
+  <footer data-aos="fade-up">
+    <p>展望未来：共建共享美好生活 · 共圆中华民族伟大复兴中国梦</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // 时间轴滚动动画
+    const timelineItems = document.querySelectorAll('.timeline div');
+    const showOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.9;
+      timelineItems.forEach(item => {
+        const rect = item.getBoundingClientRect();
+        if(rect.top < triggerBottom) {
+          item.classList.add('show');
+        }
+      });
+    };
+    window.addEventListener('scroll', showOnScroll);
+    showOnScroll();
+
+    // Chart.js 圆环图
+    const ctxDoughnut = document.getElementById('doughnutChart');
+    new Chart(ctxDoughnut, {
+      type: 'doughnut',
+      data: {
+        labels: ['教育公平', '医疗保障', '养老保障', '环境改善', '法治正义'],
+        datasets: [{
+          data: [75, 80, 70, 60, 55],
+          backgroundColor: ['#4a90e2', '#50e3c2', '#f5a623', '#e94e77', '#7b61ff']
+        }]
+      },
+      options: {
+        plugins: {
+          legend: { position: 'bottom' }
+        }
+      }
+    });
+
+    // Chart.js 柱状图
+    const ctxBar = document.getElementById('barChart');
+    new Chart(ctxBar, {
+      type: 'bar',
+      data: {
+        labels: ['教育', '医疗', '养老', '环境', '法治'],
+        datasets: [{
+          label: '满足程度 (%)',
+          data: [75, 80, 70, 60, 55],
+          backgroundColor: '#4a90e2'
+        }]
+      },
+      options: {
+        scales: {
+          y: { beginAtZero: true, max: 100 }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
